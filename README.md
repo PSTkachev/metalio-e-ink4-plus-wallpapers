@@ -10,6 +10,7 @@
 
 - [Original illustrations (27)](#original-illustrations-27) – linocut / engraving style art, cats, humor, minimalism
 - [Classic paintings in e-ink style (28)](#classic-paintings-in-e-ink-style-28) – Shishkin, Aivazovsky, Hokusai, Klimt, Vermeer, Van Gogh and more
+- [BMP sleep screens](#bmp-sleep-screens) – ready-made 24-bit BMP versions
 - [How to install](#how-to-install)
 - [Compatible devices](#compatible-devices)
 - [License](#license)
@@ -44,6 +45,10 @@ Famous public-domain paintings re-drawn as black-and-white engravings for e-ink 
 <tr><td align="center" width="25%"><a href="paintings/59_hunters_684x1216.png"><img src="paintings/59_hunters_684x1216.png" width="150" alt="Hunters at Rest – e-ink wallpaper 684x1216 for Metalio E-Ink4 Plus"></a><br><b>Hunters at Rest</b><br>Охотники на привале<br><sub>Vasily Perov, 1871</sub></td><td align="center" width="25%"><a href="paintings/60_alyonushka_684x1216.png"><img src="paintings/60_alyonushka_684x1216.png" width="150" alt="Alyonushka – e-ink wallpaper 684x1216 for Metalio E-Ink4 Plus"></a><br><b>Alyonushka</b><br>Алёнушка<br><sub>Viktor Vasnetsov, 1881</sub></td><td align="center" width="25%"><a href="paintings/61_grey_wolf_684x1216.png"><img src="paintings/61_grey_wolf_684x1216.png" width="150" alt="Ivan Tsarevich Riding the Grey Wolf – e-ink wallpaper 684x1216 for Metalio E-Ink4 Plus"></a><br><b>Ivan Tsarevich Riding the Grey Wolf</b><br>Иван-царевич на Сером волке<br><sub>Viktor Vasnetsov, 1889</sub></td><td align="center" width="25%"><a href="paintings/62_sunflowers_684x1216.png"><img src="paintings/62_sunflowers_684x1216.png" width="150" alt="Sunflowers – e-ink wallpaper 684x1216 for Metalio E-Ink4 Plus"></a><br><b>Sunflowers</b><br>Подсолнухи<br><sub>after Vincent van Gogh, 1888</sub></td></tr>
 </table>
 
+## BMP sleep screens
+
+Some firmwares want the sleep / shutdown screen as a **BMP** file. The [`sleep/`](sleep) folder contains **49 ready-made 24-bit BMP versions (684×1216)** of the wallpapers – pixel-identical to the PNGs, just copy them to the SD card.
+
 ## How to install
 
 1. Download a single PNG (click an image → **Download raw file**) or the whole pack: **Code → Download ZIP**.
@@ -74,6 +79,8 @@ Folder names may change between firmware versions – check your firmware's docu
 - **Оригинальные иллюстрации (27):** гравюра, линогравюра, котики, юмор, минимализм.
 - **Классика в стиле гравюры (28):** Шишкин, Айвазовский, Куинджи, Крамской, Васнецов, Перов, Петров-Водкин, Малевич, Хокусай, Климт, Вермеер, Ван Гог, Дега, Ренуар.
 
+**BMP для экрана сна:** в папке [`sleep/`](sleep) лежат 49 готовых 24-битных BMP 684×1216 — для прошивок, которым нужна заставка в BMP.
+
 **Как установить:** скачайте PNG (или весь архив: *Code → Download ZIP*), скопируйте на microSD-карту книги и выберите в настройках обоев или экрана блокировки вашей прошивки.
 
 Подходит также для MindReset Read Pico (小纸 Pico) и любых ридеров и телефонов с экраном 9:16.
@@ -87,4 +94,4 @@ Found an issue or want an image for another resolution? Open an [issue](../../is
 
 ---
 
-**Keywords:** Metalio E-Ink4 Plus wallpaper, Metalio E-Ink 4 Plus screensaver, 无名 4.7 壁纸, 墨水屏壁纸, e-ink wallpaper 684x1216, e-ink lock screen, e-paper screensaver, black and white wallpaper, e-reader sleep screen, Kindle lock screen, Kobo sleep screen, Read Pico wallpaper, ESP32-S31 e-reader, обои для электронной книги, заставка для e-ink, обои 684x1216.
+**Keywords:** Metalio E-Ink4 Plus wallpaper, Metalio E-Ink 4 Plus screensaver, 无名 4.7 壁纸, 墨水屏壁纸, e-ink wallpaper 684x1216, e-ink lock screen, e-paper screensaver, black and white wallpaper, e-reader sleep screen, BMP sleep screen 684x1216, Kindle lock screen, Kobo sleep screen, Read Pico wallpaper, ESP32-S31 e-reader, обои для электронной книги, заставка для e-ink, обои 684x1216.
